@@ -1,0 +1,7 @@
+{
+  "name": "LuxeStyle AI - Personal Stylist",
+  "description": "A high-end AI personal stylist that generates complete outfit recommendations based on your vibe, weather, and occasion. Features an AI-powered visualizer and a virtual closet.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
